@@ -14,14 +14,14 @@
     "test:deployment-layout": "node scripts/verify-deployment-layout.mjs"
   },
   "dependencies": {
-    "@ionic/react": "^8.8.20",
-    "@ionic/react-router": "^8.8.20",
+    "@ionic/react": "^8.8.22",
+    "@ionic/react-router": "^8.8.22",
     "ionicons": "^8.1.1",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "react-router": "^5.3.4",
     "react-router-dom": "^5.3.4",
-    "zustand": "^5.1.0"
+    "zustand": "^5.1.1"
   },
   "devDependencies": {
     "@emnapi/core": "2.0.0-alpha.3",
@@ -30,9 +30,9 @@
     "@types/react-dom": "^18.3.0",
     "@types/react-router": "^5.1.20",
     "@types/react-router-dom": "^5.3.3",
-    "@vitejs/plugin-react": "^6.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
     "typescript": "^5.9.3",
-    "vite": "^8.3.8",
+    "vite": "^8.4.6",
     "vitest": "^5.1.1"
   }
 }
